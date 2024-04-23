@@ -1,4 +1,5 @@
-HEALTH APPLICATION
+## HEALTH APPLICATION
+
 The functionality represents a sophisticated solution for managing the complexities of healthcare administration and patient data management, leveraging the Django framework's versatility and scalability. At its core, the application is designed to address the multifaceted challenges faced by healthcare facilities in organizing, accessing, and maintaining patient records.
 
 One of the fundamental pillars of the application is its ability to provide comprehensive views of health records, offering healthcare professionals and administrative staff a holistic perspective on patient information. Through intuitive user interfaces and well-structured data presentation, users can navigate through extensive datasets with ease, accessing vital details such as medical history, treatment plans, and demographic information.
